@@ -1,0 +1,13 @@
+const express=require("express");
+const router=express.Router();
+const studentController=require("../controller/studentController.js")
+
+
+router.post("/",studentController.addStudents);
+router.get("/",studentController.getStudent);
+router.get("/:id",studentController.getStudentById);
+router.put("/:id",studentController.updateStudent);
+router.delete("/:id",studentController.deleteStudent);
+
+
+module.exports=router;
